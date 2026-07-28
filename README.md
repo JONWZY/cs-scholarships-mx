@@ -47,7 +47,7 @@ This repository aggregates active and recurring academic and career opportunitie
 | Opportunity | Host / Org | Target Profile | Benefits | Approx. Timeline | Status | Link |
 | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 | **Beca ExxonMobil - COMEXUS (Big Data & IA)** | COMEXUS (Fulbright-García Robles) / ExxonMobil | Final-year STEM Undergrads (GPA 8.5+ & B2 English) | Academic Exchange in US Uni (Big Data & AI Focus) | Opens ~May / Closes ~June | `🔴 Inactive` | [Official Page](https://comexus.org.mx) |(https://example.com) |
-
+| **Programa de Jóvenes Delegados de México ante la ONU** | SRE / IMJUVE / ONU | Mexican Youth (18–24 years old) with interest in International Relations & Leadership | Fully Funded Travel & Participation as Official Mexican Delegate at the UN General Assembly (NYC) | Opens ~April / Closes ~May | `🔴 Inactive` | [Official Page](https://www.gob.mx/imjuve) |
 ---
 
 ### 💰 Grants & Scholarships
