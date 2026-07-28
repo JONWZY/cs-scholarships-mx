@@ -66,7 +66,7 @@ This repository aggregates active and recurring academic and career opportunitie
 | Opportunity | Host / Org | Target Profile | Benefits | Approx. Timeline | Status | Link |
 | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
 | **Bécalos English Challenge** | Bécalos / Fundación Televisa | Mexican Undergrads | Free English Course + Certification & International Mobility Trips for Top Performers | Opens ~Sept / Closes ~Oct | `🔴 Inactive` | [Official Page](https://englishchallenge.becalos.mx/) |
-| **Beca Santander | Python for Everybody / Python Programming** | Banco Santander / Partner Platform | Enrolled Undergrads & General Public in Mexico | Free Online Python Course + Official Professional Certificate | Opens ~Spring / Summer | `🟢 Active` | [Official Page](https://www.becas-santander.com/) |
+| **Introduction to Python Programming** | Banco Santander / Santander Open Academy | Enrolled Undergrads & General Public | Free Online Python Course + Official Certificate | Rolling / Periodic Calls | `🟢 Active` | [Official Page](https://app.santanderopenacademy.com/es/course/introduction_to_python_programming) ||
 | **Centro Público de Formación en IA** | ATDT (Gobierno de México) | Open to all Mexican Students & Public | Free Online AI Training & Official Certificate | Per Generation / Cohorts | `🔴 Inactive` | [Official Release](https://www.gob.mx/atdt/comunicacion/centro-publico-de-formacion-en-ia-abre-30-mil-lugares-para-segunda-generacion) |
 
 ---
