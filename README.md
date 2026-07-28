@@ -68,7 +68,7 @@ This repository aggregates active and recurring academic and career opportunitie
 | **Bécalos English Challenge** | Bécalos / Fundación Televisa | Mexican Undergrads | Free English Course + Certification & International Mobility Trips for Top Performers | Opens ~Sept / Closes ~Oct | `🔴 Inactive` | [Official Page](https://englishchallenge.becalos.mx/) |
 | **Introduction to Python Programming** | Banco Santander / Santander Open Academy | Enrolled Undergrads & General Public | Free Online Python Course + Official Certificate | Rolling / Periodic Calls | `🟢 Active` | [Official Page](https://app.santanderopenacademy.com/es/course/introduction_to_python_programming) ||
 | **Centro Público de Formación en IA** | ATDT (Gobierno de México) | Open to all Mexican Students & Public | Free Online AI Training & Official Certificate | Per Generation / Cohorts | `🔴 Inactive` | [Official Release](https://www.gob.mx/atdt/comunicacion/centro-publico-de-formacion-en-ia-abre-30-mil-lugares-para-segunda-generacion) |
-| **Clubes de Ciencia México (CDeCMx)** | CDeCMx / MIT, Harvard, UNAM & Partners | High School & STEM Undergrads in Mexico | Free Hands-on Intensive Science/Tech Workshops + Elite Research Mentorship | Opens ~May / Summer Bootcamps | `🔴 Inactive` | [Official Page](https://www.clubesdeciencia.org.mx/) |
+| **Clubes de Ciencia México (CDeCMx)** | CDeCMx / MIT, Harvard, UNAM | High School & STEM Undergrads in Mexico | Free Intensive STEM Workshops & Mentorship with Global Researchers | Opens ~May / Summer Bootcamps | `🔴 Inactive` | [Official Page](https://clubesdeciencia.mx/) |
 ---
 
 ## 🤝 How to Contribute
