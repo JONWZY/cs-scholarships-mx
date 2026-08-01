@@ -69,6 +69,7 @@ This repository aggregates active and recurring academic and career opportunitie
 | **Introduction to Python Programming** | Banco Santander / Santander Open Academy | Enrolled Undergrads & General Public | Free Online Python Course + Official Certificate | Rolling / Periodic Calls | `🟢 Active` | [Official Page](https://app.santanderopenacademy.com/es/course/introduction_to_python_programming) ||
 | **Centro Público de Formación en IA** | ATDT (Gobierno de México) | Open to all Mexican Students & Public | Free Online AI Training & Official Certificate | Per Generation / Cohorts | `🔴 Inactive` | [Official Release](https://www.gob.mx/atdt/comunicacion/centro-publico-de-formacion-en-ia-abre-30-mil-lugares-para-segunda-generacion) |
 | **Clubes de Ciencia México (CDeCMx)** | CDeCMx / MIT, Harvard, UNAM | High School & STEM Undergrads in Mexico | Free Intensive STEM Workshops & Mentorship with Global Researchers | Opens ~May / Summer Bootcamps | `🔴 Inactive` | [Official Page](https://clubesdeciencia.mx/) |
+| **Programa Tu Futuro** | Fundación Forge México | Youth (18–24 y/o) studying or job seeking in MX | Free Job Readiness Bootcamp + Soft Skills & Employment Connection | Periodic Cohorts | `🔴 Inactive` | [Official Page](https://fforge.org/en) |
 ---
 
 ## 🤝 How to Contribute
